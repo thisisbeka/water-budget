@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Water Budget</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#123947" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#67d2ce" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#e6fafa" letter-spacing="3">WATER  /  STORAGE</text>
+<text x="51" y="157" font-size="81" font-weight="700" fill="#e6fafa" letter-spacing="-2">Water Budget</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#e6fafa" letter-spacing="2">PYTHON</text>
+<g transform="translate(752 0)"><path d="M38 121v99h90v-99" fill="none" stroke="#e6fafa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><rect x="47" y="155" width="72" height="56" rx="3" fill="#67d2ce" opacity="0.7"/><path d="M83 93.5q-27 31 0 36q27-5 0-36" fill="#67d2ce" stroke="#67d2ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M157 88v132h90v-132" fill="none" stroke="#e6fafa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><rect x="166" y="122" width="72" height="89" rx="3" fill="#67d2ce" opacity="0.85"/><path d="M202 77.0q-27 31 0 36q27-5 0-36" fill="#67d2ce" stroke="#67d2ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M276 57v163h90v-163" fill="none" stroke="#e6fafa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><rect x="285" y="91" width="72" height="120" rx="3" fill="#67d2ce" opacity="1.0"/><path d="M321 61.5q-27 31 0 36q27-5 0-36" fill="#67d2ce" stroke="#67d2ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g>
+</g></svg>

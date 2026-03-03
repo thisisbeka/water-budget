@@ -1,0 +1,16 @@
+# Local files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+.pytest_cache/
+/report.json
+/levels.svg

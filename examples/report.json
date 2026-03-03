@@ -1,0 +1,761 @@
+[
+  {
+    "capacity": "500",
+    "initial": "0",
+    "remaining": "0.0",
+    "collected": "2432.0",
+    "supplied": "1652.0",
+    "deficit": "373.0",
+    "overflow": "780.0",
+    "coverage_pct": "81.58024691358024691358024691358024691358",
+    "short_days": 7,
+    "series": [
+      {
+        "date": "2026-06-01",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-02",
+        "collected": "320.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "320.0"
+      },
+      {
+        "date": "2026-06-03",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "373.0"
+      },
+      {
+        "date": "2026-06-04",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "298.0"
+      },
+      {
+        "date": "2026-06-05",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "223.0"
+      },
+      {
+        "date": "2026-06-06",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "148.0"
+      },
+      {
+        "date": "2026-06-07",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "73.0"
+      },
+      {
+        "date": "2026-06-08",
+        "collected": "64.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "62.0"
+      },
+      {
+        "date": "2026-06-09",
+        "collected": "0.0",
+        "supplied": "62.0",
+        "deficit": "13.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-10",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-11",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-12",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-13",
+        "collected": "1280.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "780.0",
+        "level": "500.0"
+      },
+      {
+        "date": "2026-06-14",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "425.0"
+      },
+      {
+        "date": "2026-06-15",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "350.0"
+      },
+      {
+        "date": "2026-06-16",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "275.0"
+      },
+      {
+        "date": "2026-06-17",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "328.0"
+      },
+      {
+        "date": "2026-06-18",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "253.0"
+      },
+      {
+        "date": "2026-06-19",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "178.0"
+      },
+      {
+        "date": "2026-06-20",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "103.0"
+      },
+      {
+        "date": "2026-06-21",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "28.0"
+      },
+      {
+        "date": "2026-06-22",
+        "collected": "0.0",
+        "supplied": "28.0",
+        "deficit": "47.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-23",
+        "collected": "384.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "384.0"
+      },
+      {
+        "date": "2026-06-24",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "309.0"
+      },
+      {
+        "date": "2026-06-25",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "362.0"
+      },
+      {
+        "date": "2026-06-26",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "287.0"
+      },
+      {
+        "date": "2026-06-27",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "212.0"
+      },
+      {
+        "date": "2026-06-28",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "137.0"
+      },
+      {
+        "date": "2026-06-29",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "62.0"
+      },
+      {
+        "date": "2026-06-30",
+        "collected": "0.0",
+        "supplied": "62.0",
+        "deficit": "13.0",
+        "overflow": "0",
+        "level": "0.0"
+      }
+    ]
+  },
+  {
+    "capacity": "1000",
+    "initial": "0",
+    "remaining": "440.0",
+    "collected": "2432.0",
+    "supplied": "1712.0",
+    "deficit": "313.0",
+    "overflow": "280.0",
+    "coverage_pct": "84.54320987654320987654320987654320987654",
+    "short_days": 5,
+    "series": [
+      {
+        "date": "2026-06-01",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-02",
+        "collected": "320.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "320.0"
+      },
+      {
+        "date": "2026-06-03",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "373.0"
+      },
+      {
+        "date": "2026-06-04",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "298.0"
+      },
+      {
+        "date": "2026-06-05",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "223.0"
+      },
+      {
+        "date": "2026-06-06",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "148.0"
+      },
+      {
+        "date": "2026-06-07",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "73.0"
+      },
+      {
+        "date": "2026-06-08",
+        "collected": "64.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "62.0"
+      },
+      {
+        "date": "2026-06-09",
+        "collected": "0.0",
+        "supplied": "62.0",
+        "deficit": "13.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-10",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-11",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-12",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-13",
+        "collected": "1280.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "280.0",
+        "level": "1000.0"
+      },
+      {
+        "date": "2026-06-14",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "925.0"
+      },
+      {
+        "date": "2026-06-15",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "850.0"
+      },
+      {
+        "date": "2026-06-16",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "775.0"
+      },
+      {
+        "date": "2026-06-17",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "828.0"
+      },
+      {
+        "date": "2026-06-18",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "753.0"
+      },
+      {
+        "date": "2026-06-19",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "678.0"
+      },
+      {
+        "date": "2026-06-20",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "603.0"
+      },
+      {
+        "date": "2026-06-21",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "528.0"
+      },
+      {
+        "date": "2026-06-22",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "453.0"
+      },
+      {
+        "date": "2026-06-23",
+        "collected": "384.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "837.0"
+      },
+      {
+        "date": "2026-06-24",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "762.0"
+      },
+      {
+        "date": "2026-06-25",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "815.0"
+      },
+      {
+        "date": "2026-06-26",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "740.0"
+      },
+      {
+        "date": "2026-06-27",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "665.0"
+      },
+      {
+        "date": "2026-06-28",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "590.0"
+      },
+      {
+        "date": "2026-06-29",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "515.0"
+      },
+      {
+        "date": "2026-06-30",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "440.0"
+      }
+    ]
+  },
+  {
+    "capacity": "1500",
+    "initial": "0",
+    "remaining": "720.0",
+    "collected": "2432.0",
+    "supplied": "1712.0",
+    "deficit": "313.0",
+    "overflow": "0",
+    "coverage_pct": "84.54320987654320987654320987654320987654",
+    "short_days": 5,
+    "series": [
+      {
+        "date": "2026-06-01",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-02",
+        "collected": "320.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "320.0"
+      },
+      {
+        "date": "2026-06-03",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "373.0"
+      },
+      {
+        "date": "2026-06-04",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "298.0"
+      },
+      {
+        "date": "2026-06-05",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "223.0"
+      },
+      {
+        "date": "2026-06-06",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "148.0"
+      },
+      {
+        "date": "2026-06-07",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "73.0"
+      },
+      {
+        "date": "2026-06-08",
+        "collected": "64.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "62.0"
+      },
+      {
+        "date": "2026-06-09",
+        "collected": "0.0",
+        "supplied": "62.0",
+        "deficit": "13.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-10",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-11",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-12",
+        "collected": "0.0",
+        "supplied": "0.0",
+        "deficit": "75.0",
+        "overflow": "0",
+        "level": "0.0"
+      },
+      {
+        "date": "2026-06-13",
+        "collected": "1280.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1280.0"
+      },
+      {
+        "date": "2026-06-14",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1205.0"
+      },
+      {
+        "date": "2026-06-15",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1130.0"
+      },
+      {
+        "date": "2026-06-16",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1055.0"
+      },
+      {
+        "date": "2026-06-17",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1108.0"
+      },
+      {
+        "date": "2026-06-18",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1033.0"
+      },
+      {
+        "date": "2026-06-19",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "958.0"
+      },
+      {
+        "date": "2026-06-20",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "883.0"
+      },
+      {
+        "date": "2026-06-21",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "808.0"
+      },
+      {
+        "date": "2026-06-22",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "733.0"
+      },
+      {
+        "date": "2026-06-23",
+        "collected": "384.0",
+        "supplied": "0",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1117.0"
+      },
+      {
+        "date": "2026-06-24",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1042.0"
+      },
+      {
+        "date": "2026-06-25",
+        "collected": "128.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1095.0"
+      },
+      {
+        "date": "2026-06-26",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "1020.0"
+      },
+      {
+        "date": "2026-06-27",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "945.0"
+      },
+      {
+        "date": "2026-06-28",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "870.0"
+      },
+      {
+        "date": "2026-06-29",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "795.0"
+      },
+      {
+        "date": "2026-06-30",
+        "collected": "0.0",
+        "supplied": "75",
+        "deficit": "0",
+        "overflow": "0",
+        "level": "720.0"
+      }
+    ]
+  }
+]
